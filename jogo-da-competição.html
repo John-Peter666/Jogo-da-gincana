@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="jogo-da-competição.css">
+    <title>Gincana</title>
+</head>
+<header id="cabecalho">
+    <div class="falante">
+        <h1>OLÁ, PODE ENTRAR QUE A GINCANA JÁ VAI COMEÇAR</h1>
+    </div>
+    <h2 class="titulo-jogo">O primeiro jogo é o jogo da adivinhação!</h2>
+</header>
+<body>
+    
+    <div id="container-jogos">
+        
+        <div id="tela-adivinhacao">
+            <div class="adivinhação">
+                <h3>VOCÊ DEVE ADIVINHAR O NÚMERO QUE ESTÁ EM MINHA MENTE, ELE ESTÁ ENTRE 1 E 100</h3>
+                <br>
+                
+                <div class="container-input-button">
+                    <input type="number" id="numero" min="1" max="100" required>
+                    <button id="botao">ENVIAR</button>
+                </div>
+                
+                <p id="resultado" class="resultado"></p>
+            </div>
+        </div>
+        
+        <div id="mole" class="esconder">
+            <div>
+                <h1 class="mole-clebson">Agora prepare-se para bater na toupeira Clebson!</h1>
+            </div>
+            
+            <div class="timer">
+                <p>TEMPO RESTANTE: <span id="tempo">20</span> SEGUNDOS</p>
+            </div>
+            <div id="board" class="esconder"></div>
+        </div>
+        
+        <div id="tela-final" class="esconder">
+            <p id="mensagem-final">APERTE O BOTÃO O MÁXIMO DE VEZES ANTES QUE O TEMPO ACABE!! RÁPIDOOOO :O</p>
+            <div id="temporizador-final">TEMPO: <span id="timer-final-span">5</span></div>
+            <button id="botao-final">CLIQUE AQUI</button> 
+        </div>
+        
+    </div>
+    
+    <div id="container-pontos" class="container-pontos">
+        <p class="pontos">PONTOS: <span id="pontos">10</span></p>
+    </div>
+    <script src="jogo-da-competição.js"></script>
+</body>
+</html>
