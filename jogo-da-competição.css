@@ -1,0 +1,218 @@
+header {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.falante {
+    display: flex;
+    background-color: rgb(248, 169, 183);
+    border-radius: 20px;
+    width: 500px;
+    height: 180px;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+h2 {
+    display: flex;
+    background-color: rgb(248, 169, 183);
+    border-radius: 20px;
+    width: 400px;
+    height: 40px;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+/* BODY E GERAL */
+body {
+    display: flex;
+    background-image: url("Captura\ de\ tela\ 2025-09-12\ 150848.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+#container-jogos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+#tela-adivinhacao, #mole, #tela-final {
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin-top: 50px;
+
+    justify-content: center; 
+}
+
+
+.adivinhação {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: first baseline;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    background-color: rgb(248, 169, 183);
+    border-radius: 20px;
+    width: 500px;
+    height: 250px;
+    margin: 0 auto;
+}
+
+.container-input-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.adivinhação input,
+.adivinhação button {
+    width: 100px;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.resultado {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: first baseline;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    background-color: rgb(248, 169, 183);
+    border-radius: 20px;
+    width: 500px;
+    height: 250px;
+    margin: 0 auto;
+}
+
+/*jogo 2: bata no SR. Clebson */
+.esconder {
+    display: none !important;
+}
+
+.mole-clebson {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    background-color: rgb(122, 168, 168);
+    border-radius: 20px;
+    width: 500px;
+    height: 100px;
+    margin: 50px auto 0 auto;
+}
+
+.timer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 20px;
+    background-color: rgb(122, 168, 168);
+    border-radius: 30px;
+}
+
+#board {
+    display: flex;
+    flex-wrap: wrap;
+    border: 3px solid white;
+    border-radius: 20px;
+    width: 400px;
+    height: 400px;
+    background: url("soil.png");
+    margin: 0 auto;
+}
+
+#board div {
+    position: relative;
+    width: 133px;
+    height: 133px;
+    background-image: url(pipe.png);
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+#board img {
+    position: absolute;
+    bottom: 40%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 83px;
+    height: 83px;
+    transition: all 0.2s ease-in-out;
+}
+
+/*JOGO FINALLLL*/
+#mensagem-final {
+    background-color: #00ff00; /* Bolha verde */
+    border: 3px solid white;
+    border-radius: 20px;
+    padding: 15px 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    color: black;
+    text-align: center;
+    margin-bottom: 20px; /* Espaçamento mensagem e o timer */
+}
+
+#temporizador-final {
+    font-size: 24px;
+    font-weight: bold;
+    border: 3px solid white;
+    border-radius: 20px;
+    padding: 20px;
+    background-color:  #00ff00; 
+    color: white; 
+    margin-bottom: 15px; /* Espaçamento timer e o botão */
+}
+
+#botao-final {
+    padding: 20px 40px;
+    background-color: #00ff00;
+    border: 3px solid white;
+    border-radius: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    cursor: pointer;
+    text-align: center;
+    color: black;
+}
+
+/* PONTOS */
+.container-pontos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 20px;
+    background-color: rgb(248, 169, 183);
+    border-radius: 30px;
+    padding: 20px;
+    transition: width 0.5s, padding 0.5s;
+    width: auto;
+    text-align: center;
+}
