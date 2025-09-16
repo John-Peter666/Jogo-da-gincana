@@ -50,20 +50,20 @@ body {
 }
 
 #tela-adivinhacao, #mole, #tela-final {
-<<<<<<< HEAD
+
     display: flex; 
-=======
+
     display: flex; /* Garante que os elementos internos se organizem */
->>>>>>> 7b3d53243c8f557705743af50be3ff3940a07402
+
     flex-direction: column;
     align-items: center;
     width: 100%;
     margin-top: 50px;
-<<<<<<< HEAD
 
-=======
+
+
     /* Ajuste para que a tela final se adapte ao conteúdo */
->>>>>>> 7b3d53243c8f557705743af50be3ff3940a07402
+
     justify-content: center; 
 }
 
@@ -112,11 +112,11 @@ body {
     margin: 0 auto;
 }
 
-<<<<<<< HEAD
+
 /*jogo 2: bata no SR. Clebson */
-=======
+
 /*jogo 2: bata no SR. Mole */
->>>>>>> 7b3d53243c8f557705743af50be3ff3940a07402
+
 .esconder {
     display: none !important;
 }
@@ -187,11 +187,11 @@ body {
     font-size: 20px;
     color: black;
     text-align: center;
-<<<<<<< HEAD
+
     margin-bottom: 20px; /* Espaçamento mensagem e o timer */
-=======
+
     margin-bottom: 20px; /* Espaçamento entre a mensagem e o timer */
->>>>>>> 7b3d53243c8f557705743af50be3ff3940a07402
+
 }
 
 #temporizador-final {
@@ -200,15 +200,15 @@ body {
     border: 3px solid white;
     border-radius: 20px;
     padding: 20px;
-<<<<<<< HEAD
+
     background-color:  #00ff00; 
     color: white; 
     margin-bottom: 15px; /* Espaçamento timer e o botão */
-=======
+
     background-color:  #00ff00; /* Fundo do temporizador */
     color: white; /* Cor do temporizador */
     margin-bottom: 15px; /* Espaçamento entre o timer e o botão */
->>>>>>> 7b3d53243c8f557705743af50be3ff3940a07402
+
 }
 
 #botao-final {
